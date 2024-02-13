@@ -3,15 +3,33 @@
 
 ## Toolkit
 
-Toolkit is a collection of libraries that enhance the power and flexibility
-of [Jetpack Compose][compose] with features that are not officially supported.
+`Toolkit` is a collection of libraries that enhance the power and flexibility
+of [Jetpack Compose](https://developer.android.com/jetpack/androidx/releases/compose) with features that are not officially supported.
 
-Toolkit is a playground for new Compose APIs, where you can explore new possibilities and solutions
-with Compose. Toolkit was originally created for personal use, but now it is open to the public so
+`Toolkit` is a playground for new Compose `APIs`, where you can explore new possibilities and
+solutions
+with Compose. `Toolkit` was originally created for personal use, but now it is open to the public so
 that everyone can contribute and benefit from it.
 
-## License
+## Libraries
 
+### 📫 Foundation
+A library that provides basic tools to create advanced and interactive UI and layouts for Jetpack
+Compose, a modern UI toolkit for Android development.
+
+### 🎨 Material2
+A library that provides missing/simplified ready to use Material Design components for Jetpack
+Compose.
+
+### 🌈 Material3
+A library that provides missing/simplified Material Design 3 components for Jetpack Compose, the
+next evolution of Material Design.
+
+### ⚙️ Preferences
+A library that simplifies the use of Jetpack Preference DataStore, a new and improved data storage
+solution for Android.
+
+## License
 ```
 Copyright 2023 Zakir Sheikh
  
