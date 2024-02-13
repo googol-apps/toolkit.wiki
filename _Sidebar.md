@@ -7,4 +7,5 @@
 > [AppBar](https://github.com/iZakirSheikh/toolkit/wiki/material2_appbars)
 
 [Material3<sup>etx</sup>](https://github.com/iZakirSheikh/toolkit/wiki/material2)
-> [Preferences<sup>etx</sup>](https://github.com/iZakirSheikh/toolkit/wiki/preferences)
+
+[Preferences<sup>etx</sup>](https://github.com/iZakirSheikh/toolkit/wiki/preferences)
