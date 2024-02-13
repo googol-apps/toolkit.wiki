@@ -13,15 +13,15 @@ that everyone can contribute and benefit from it.
 
 ## Libraries
 
-### 📫 Foundation
+### 📫 Foundation<sup>etx</sup>
 A library that provides basic tools to create advanced and interactive UI and layouts for Jetpack
 Compose, a modern UI toolkit for Android development.
 
-### 🎨 Material2
+### 🎨 Material2<sup>etx</sup>
 A library that provides missing/simplified ready to use Material Design components for Jetpack
 Compose.
 
-### 🌈 Material3
+### 🌈 Material3<sup>etx</sup>
 A library that provides missing/simplified Material Design 3 components for Jetpack Compose, the
 next evolution of Material Design.
 
