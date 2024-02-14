@@ -79,8 +79,6 @@ similar. They share several key parameters:
 
 ### Usage
 
-### Usage
-
 The largeTopBar is a composable function that allows you to easily create dynamic app bars in your
 Android apps. By customizing its scrollBehaviours, you can achieve various collapsing behaviors
 similar to the LargeTopAppBar in Material3. Additionally, setting different values for the maxHeight
