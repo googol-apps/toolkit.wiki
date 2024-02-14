@@ -13,19 +13,19 @@ that everyone can contribute and benefit from it.
 
 ## Libraries
 
-### 📫 Foundation<sup>etx</sup>
+### 📫 [Foundation](https://github.com/iZakirSheikh/toolkit/wiki/foundation)<sup>ktx</sup>
 A library that provides basic tools to create advanced and interactive UI and layouts for Jetpack
 Compose, a modern UI toolkit for Android development.
 
-### 🎨 Material2<sup>etx</sup>
+### 🎨 [Material2](https://github.com/iZakirSheikh/toolkit/wiki/material2)<sup>ktx</sup>
 A library that provides missing/simplified ready to use Material Design components for Jetpack
 Compose.
 
-### 🌈 Material3<sup>etx</sup>
+### 🌈 [Material3](https://github.com/iZakirSheikh/toolkit/wiki/material3)<sup>ktx</sup>
 A library that provides missing/simplified Material Design 3 components for Jetpack Compose, the
 next evolution of Material Design.
 
-### ⚙️ Preferences
+### ⚙️ [Preferences](https://github.com/iZakirSheikh/toolkit/wiki/preferences)
 A library that simplifies the use of Jetpack Preference DataStore, a new and improved data storage
 solution for Android.
 
