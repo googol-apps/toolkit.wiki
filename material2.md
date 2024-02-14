@@ -10,14 +10,37 @@ entry point of Compose, designed to provide simplified components for use in you
 
 # Overview
 
-| Component | APIs                    | Description                                     |
-|-----------|-------------------------|-------------------------------------------------|
-| App Bars  | LargeTopAppBar          | M2 large top app bar equalivalent to same in M3 |
-|           | TopAppBar               | M2 small top app bar equalivalent to same in M3 |
-|           | CollapsableTopBarLayout | M2 custom top app bar                           |
+| Component                                                                       | APIs                                                                                | Description                                     |
+|---------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|-------------------------------------------------|
+| [AppBar](https://github.com/iZakirSheikh/toolkit/wiki/material2_appbars#appbar) | [LargeAppBar](https://github.com/iZakirSheikh/toolkit/wiki/material2_appbars#usage) | M2 large top app bar equalivalent to same in M3 |
+|                                                                                 | [TopAppBar](https://github.com/iZakirSheikh/toolkit/wiki/material2_appbars#usage)   | M2 small top app bar equalivalent to same in M3 |
+|                                                                                 | CollapsableTopBarLayout                                                             | M2 custom top app bar                           |
 
+# Usage
 
+To use Material2 <sup>ktx</sup>, you need to add the dependency to your project.
+Here are the steps to do that:
 
+* Add the JitPack repository to your root build.gradle file
+
+```
+kdependencyResolutionManagement {
+	repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+	repositories {
+		mavenCentral()
+		// Add this to the root level gradle.
+		maven { url 'https://jitpack.io' }
+	}
+}
+```
+
+* Add the Toolkit dependency to your app module build.gradle file
+
+```
+dependencies {
+    implementation 'com.github.prime-zs.toolkit:material2:$version'
+}
+```
       
 
 
