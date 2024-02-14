@@ -113,9 +113,18 @@ Scaffold(
 
 ### CollapsableAppBarLayout
 
-| Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Preview                                                                                                                                           |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| This is the actual implementation of `CollapsibleAppBarLayout`. It serves as the foundation forboth `LargeTopAppBar` and `TopAppBar`. In the future, it will be extracted to a separate module or library. You have the freedom to create your own implementation based on this one, similar to how`LargeTopAppBar` is designed. The provided `modifiers`, such as `Modifier.road` and `Modifier.parallax`, offer customization options. Additionally, you can specify a `layoutId` to  assign a default function to a component, like LayoutIdNavIcon`` from `TopBarDefaults`. This ensures that the navigation icon is laid out according to the `LargeTopAppBar` implementation. | <div align="center"><img src="https://github.com/iZakirSheikh/toolkit/assets/46754437/2048dafa-8eec-44e3-ae54-a2d68365cd74" width= "300px"></div> |
+This is the actual implementation of `CollapsibleAppBarLayout`. It serves as the foundation
+for both `LargeTopAppBar` and `TopAppBar`. In the future, it will be extracted to a separate module
+or library. You have the freedom to create your own implementation based on this one, similar to
+how`LargeTopAppBar` is designed. The provided `modifiers`, such as `Modifier.road`
+and `Modifier.parallax`, offer customization options. Additionally, you can specify a `layoutId` to
+assign a default function to a component, like LayoutIdNavIcon`` from `TopBarDefaults`. This ensures
+that the navigation icon is laid out according to the `LargeTopAppBar` implementation.
+
+| Description                                                                                                                                                                       | Preview                                                                                                                                           |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| Explore the CollapsibleAppBarLayout implementation, serving as the foundation for both LargeTopAppBar and TopAppBar. This component can be customized based on your requirements. | <div align="center"><img src="https://github.com/iZakirSheikh/toolkit/assets/46754437/2048dafa-8eec-44e3-ae54-a2d68365cd74" width= "300px"></div> |
+
 
 #### Example code for Custom impl of CollapsableTopBarLayout
 
