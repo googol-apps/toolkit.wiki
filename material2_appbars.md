@@ -113,19 +113,9 @@ Scaffold(
 
 ### CollapsableAppBarLayout
 
-This is the actual implementation of `CollapsibleAppBarLayout`. It serves as the foundation for
-both `LargeTopAppBar` and `TopAppBar`. In the future, it will be extracted to a separate module or
-library.
-You have the freedom to create your own implementation based on this one, similar to how
-`LargeTopAppBar` is designed. The provided `modifiers`, such as `Modifier.road`
-and `Modifier.parallax`, offer customization options. Additionally, you can specify a `layoutId` to
-assign a default function to a component, like LayoutIdNavIcon`` from `TopBarDefaults`. This ensures
-that the navigation icon is laid out according to the `LargeTopAppBar` implementation.
-
-#### Example of CollapsableTopAppBar from [Audiofy](https://github.com/iZakirSheikh/Audiofy) is below
-
-<div align="center"><img src="https://github.com/iZakirSheikh/toolkit/assets/46754437/2048dafa-8eec-44e3-ae54-a2d68365cd74" width= "256px"></div>
-<div align="center">Figure. CollapsableTopAppBar in Audiofy.</div>
+| Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Preview                                                                                                                                           |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| This is the actual implementation of `CollapsibleAppBarLayout`. It serves as the foundation forboth `LargeTopAppBar` and `TopAppBar`. In the future, it will be extracted to a separate module or library. You have the freedom to create your own implementation based on this one, similar to how`LargeTopAppBar` is designed. The provided `modifiers`, such as `Modifier.road` and `Modifier.parallax`, offer customization options. Additionally, you can specify a `layoutId` to  assign a default function to a component, like LayoutIdNavIcon`` from `TopBarDefaults`. This ensures that the navigation icon is laid out according to the `LargeTopAppBar` implementation. | <div align="center"><img src="https://github.com/iZakirSheikh/toolkit/assets/46754437/2048dafa-8eec-44e3-ae54-a2d68365cd74" width= "300px"></div> |
 
 #### Example code for Custom impl of CollapsableTopBarLayout
 
@@ -194,7 +184,9 @@ CollapsableTopBarLayout(
 }
 ```
 
-Download [Audiofy](https://play.google.com/store/apps/details?id=com.prime.player&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1) to explore a working implementation of
-the CollapsibleAppBarLayout component.
+###### Download [Audiofy](https://play.google.com/store/apps/details?id=com.prime.player&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1) to explore a working implementation of the CollapsibleAppBarLayout component.
+
+
+
 
 
