@@ -10,11 +10,11 @@ entry point of Compose, designed to provide simplified components for use in you
 
 # Overview
 
-| Component                                                                       | APIs                                                                                | Description                                     |
-|---------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|-------------------------------------------------|
-| [AppBar](https://github.com/iZakirSheikh/toolkit/wiki/material2_appbars#appbar) | [LargeAppBar](https://github.com/iZakirSheikh/toolkit/wiki/material2_appbars#usage) | M2 large top app bar equalivalent to same in M3 |
-|                                                                                 | [TopAppBar](https://github.com/iZakirSheikh/toolkit/wiki/material2_appbars#usage)   | M2 small top app bar equalivalent to same in M3 |
-|                                                                                 | CollapsableTopBarLayout                                                             | M2 custom top app bar                           |
+| Component                                                                       | APIs                                                                                                              | Description                                     |
+|---------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|-------------------------------------------------|
+| [AppBar](https://github.com/iZakirSheikh/toolkit/wiki/material2_appbars#appbar) | [LargeAppBar](https://github.com/iZakirSheikh/toolkit/wiki/material2_appbars#usage)                               | M2 large top app bar equalivalent to same in M3 |
+|                                                                                 | [TopAppBar](https://github.com/iZakirSheikh/toolkit/wiki/material2_appbars#usage)                                 | M2 small top app bar equalivalent to same in M3 |
+|                                                                                 | [CollapsableTobBarLayout](https://github.com/iZakirSheikh/toolkit/wiki/material2_appbars#collapsableappbarlayout) | M2 actual collapsable topbar Layout             |
 
 # Usage
 
