@@ -111,4 +111,90 @@ Scaffold(
 }
 ```
 
+### CollapsableAppBarLayout
+
+This is the actual implementation of `CollapsibleAppBarLayout`. It serves as the foundation for
+both `LargeTopAppBar` and `TopAppBar`. In the future, it will be extracted to a separate module or
+library.
+You have the freedom to create your own implementation based on this one, similar to how
+`LargeTopAppBar` is designed. The provided `modifiers`, such as `Modifier.road`
+and `Modifier.parallax`, offer customization options. Additionally, you can specify a `layoutId` to
+assign a default function to a component, like LayoutIdNavIcon`` from `TopBarDefaults`. This ensures
+that the navigation icon is laid out according to the `LargeTopAppBar` implementation.
+
+#### Example of CollapsableTopAppBar from [Audiofy](https://github.com/iZakirSheikh/Audiofy) is below
+
+<div align="center"><img src="https://github.com/iZakirSheikh/toolkit/assets/46754437/2048dafa-8eec-44e3-ae54-a2d68365cd74" width= "256px"></div>
+<div align="center">Figure. CollapsableTopAppBar in Audiofy.</div>
+
+#### Example code for Custom impl of CollapsableTopBarLayout
+
+```kotlin
+@Composable
+CollapsableTopBarLayout(
+    height = 56.dp,
+    maxHeight = 220.dp,
+    insets = insets,
+    scrollBehavior = behaviour,
+    modifier = modifier
+) {
+    // Background with image representation and gradient
+    val id by state.carousel.collectAsState()
+    val colors = Material.colors
+    val gradient =
+        Brush.verticalGradient(colors = listOf(Color.Transparent, colors.background))
+
+    // Background
+    Crossfade(
+        targetState = Repository.toAlbumArtUri(id ?: 0),
+        animationSpec = tween(4_000),
+        modifier = Modifier
+            .fillMaxSize()
+            .foreground(lerp(colors.surfaceColorAtElevation(2.dp), Color.Transparent, fraction))
+            .foreground(gradient)
+            .layoutId(TopAppBarDefaults.LayoutIdBackground),
+        content = { value ->
+            // Impleent the background along with effect 
+        }
+    )
+
+    // Navigation Icon.
+    val provider = LocalSystemFacade.current
+    IconButton(
+        onClick = { provider.launchAppStore() },
+        painter = rememberVectorPainter(image = Icons.Outlined.Info),
+        contentDescription = "about us",
+        modifier = Modifier.layoutId(TopAppBarDefaults.LayoutIdNavIcon)
+    )
+
+    // Actions  (Buy and settings)
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier.layoutId(TopAppBarDefaults.LayoutIdAction),
+        content = {
+            // Implement Actions
+        }
+    )
+
+    // Title with smooth transition between sizes and positions
+    Text(
+        text = textResource(id = R.string.library_title),
+        fontWeight = FontWeight.Light,
+        style = lerp(NormalTopBarTitle, LargeTopBarTitle, fraction),
+        modifier = Modifier
+            // Custom road modifier.
+            .road(Alignment.CenterStart, Alignment.BottomStart)
+            // pass standard layoutId for support 
+            .layoutId(TopAppBarDefaults.LayoutIdCollapsable_title)
+            .offset {
+                val dp = lerp(0.dp, 16.dp, fraction)
+                IntOffset(dp.roundToPx(), -dp.roundToPx())
+            }
+    )
+}
+```
+
+Download [Audiofy](https://play.google.com/store/apps/details?id=com.prime.player&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1) to explore a working implementation of
+the CollapsibleAppBarLayout component.
+
 
