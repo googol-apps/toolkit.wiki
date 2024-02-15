@@ -11,37 +11,8 @@ as follows:
 
 <!-- Figure 1 -->
 <div align="center"><img src="https://github.com/iZakirSheikh/toolkit/assets/46754437/bf5ca544-207e-4ca9-aaa8-f3db6b1065fb" width= "50%"></div>
-<div align="center">Figure 1. A top app bar (left) and a bottom app bar (right).</div>
+<div align="center">Figure - A top app bar (left) and a bottom app bar (right).</div>
 
-<!-- Figure 1 -->
-**TopAppBar**
-
-The following table outlines the 2 types of top app bars:
-<div align="center">
-
-| Type                                                                      | Visual                                                                                                 |
-|---------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| TopAppBar: For screens that don't require a lot of navigation or actions. | ![image](https://github.com/iZakirSheikh/toolkit/assets/46754437/d4c2fbda-386c-4900-baa8-e2347803d1fc) |
-| LargeTopAppBar: For screens that require a lot of navigation and actions. | ![image](https://github.com/iZakirSheikh/toolkit/assets/46754437/019f4cf7-b3de-42e7-9682-f995920ba6a7) |
-
-</div>
-
-<!-- Usage and Example & Preview -->
-
-# AppBar
-
-App bars are containers that provide the user access to key features and navigation items. There are
-two types of app bars, top app bars and bottom app bars. Their respective appearance and purpose are
-as follows:
-
-| Type           | Appearance                       | Purpose                                                                                                                                     |
-|----------------|----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| Top app bar    | Across the top of the screen.    | Provides access to key tasks and information. Generally hosts a title, core action items, and certain navigation items.                     |
-| Bottom app bar | Across the bottom of the screen. | Typically includes core navigation items. May also provide access to other key actions, such as through a contained floating action button. |
-
-<!-- Figure 1 -->
-<div align="center"><img src="https://github.com/iZakirSheikh/toolkit/assets/46754437/bf5ca544-207e-4ca9-aaa8-f3db6b1065fb" width= "50%"></div>
-<div align="center">Figure 1. A top app bar (left) and a bottom app bar (right).</div>
 
 <!-- Figure 1 -->
 **TopAppBar**
@@ -121,9 +92,8 @@ and `Modifier.parallax`, offer customization options. Additionally, you can spec
 assign a default function to a component, like LayoutIdNavIcon`` from `TopBarDefaults`. This ensures
 that the navigation icon is laid out according to the `LargeTopAppBar` implementation.
 
-| Description                                                                                                                                                                       | Preview                                                                                                                                           |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| Explore the CollapsibleAppBarLayout implementation, serving as the foundation for both LargeTopAppBar and TopAppBar. This component can be customized based on your requirements. | <div align="center"><img src="https://github.com/iZakirSheikh/toolkit/assets/46754437/2048dafa-8eec-44e3-ae54-a2d68365cd74" width= "300px"></div> |
+<div align="center"><img src="https://github.com/iZakirSheikh/toolkit/assets/46754437/2048dafa-8eec-44e3-ae54-a2d68365cd74" width= "300px"></div>
+<div align="center">Figure - Preview CollapsableTopBarLayout</div>
 
 
 #### Example code for Custom impl of CollapsableTopBarLayout
