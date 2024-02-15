@@ -95,7 +95,6 @@ that the navigation icon is laid out according to the `LargeTopAppBar` implement
 <div align="center"><img src="https://github.com/iZakirSheikh/toolkit/assets/46754437/2048dafa-8eec-44e3-ae54-a2d68365cd74" width= "300px"></div>
 <div align="center">Figure - Preview CollapsableTopBarLayout</div>
 
-
 #### Example code for Custom impl of CollapsableTopBarLayout
 
 ```kotlin
@@ -164,8 +163,3 @@ CollapsableTopBarLayout(
 ```
 
 ###### Download [Audiofy](https://play.google.com/store/apps/details?id=com.prime.player&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1) to explore a working implementation of the CollapsibleAppBarLayout component.
-
-
-
-
-
