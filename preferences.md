@@ -37,7 +37,8 @@ val prefs = Preferences(context, "my_preferences.db")
 
 Because Preferences DataStore does not use a predefined schema, you must use the corresponding key
 type function to define a key for each value that you need to store Preferences instance. For
-example, to define a key for an int value, use intPreferencesKey().
+example, to define a key for an int value, use ```intPreferencesKey()```. Similarly others like 
+stringPreferenceKey() etc. can be used to define other values.
 
 Like other keys the ```intPreferencesKey``` takes 3 args Preference ```name```, ```defaultValue```
 and ```IntSaver```.
@@ -45,10 +46,10 @@ and ```IntSaver```.
 ```kotlin
 // create a normal int key.
 // note that this returns a null when no value is saved
-val intKey = intPreferencesKey("normal_int")
+val intKey = intPreferencesKey("your_normal_int_key")
 
 // This creates an int Preference key that returns defaultValue value when no value is saved.
-val intKey2 = intPreferencesKey("int_with_default_value", 1)
+val intKey2 = intPreferencesKey("your_int _key_with_default_value", 1)
 
 // key with transformer.
 val intKey3 = intPreferenceKey(
@@ -69,24 +70,28 @@ val intKey3 = intPreferenceKey(
 
 # Read/Write values.
 
-To read write values to prefrence data store you simply need to call operator methods get and set.
+To read write values to preference data store you simply need to call operator methods get and set.
 
 ## Example
 
 ```kotlin
 // the getter returns the flow 
-// The returned flow depens on the type of key passed.
+// The returned flow depends on the type of key passed.
 // it automatically handles the transformation if required.
 val flow = prefs[intKey]
 
 // to save a value you simply need to call 
 // Note this method is not suspend. It internally uses 
-// the coroutine you passed when creating the preference refrence.
+// the coroutine you passed when creating the preference reference.
 prefs[intKey] = 5
 
 // To get a value with out flow 
 // you can simply call 
 val value = prefs.value(intKey)
+
+// In compose you can use these methods
+val value by prefs.observeAsState(key = "you_defined_key")
+
 
 ```
 
