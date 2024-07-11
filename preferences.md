@@ -1,7 +1,5 @@
 # Preferences<sup>ktx</sup>
 
-# Intro
-
 The [
 ***Preferences Data Store***](https://developer.android.com/topic/libraries/architecture/datastore)
 in Android allows apps to store key-value pairs, such as booleans, integers, and strings, for user
