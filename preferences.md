@@ -2,16 +2,18 @@
 
 The [
 ***Preferences Data Store***](https://developer.android.com/topic/libraries/architecture/datastore)
-in Android allows apps to store key-value pairs, such as booleans, integers, and strings, for user
-preferences and settings.
+in Android allows apps to store key-value pairs, such as ```booleans```, ```integers```,
+and ```strings```, for user
+_preferences _and _settings_.
 
 However, using the Preferences Data Store directly can be cumbersome due to the boilerplate code
-required for reading and writing data. The ***Preferences*** class simplifies this by acting as a
+required for reading and writing data. The `Preferences `class simplifies this by acting as a
 wrapper, offering an easier API for interacting with the store.
 
-The ***Preferences*** class provides methods for getting and setting values, handling default
-values, data migration, and type conversion. This abstraction reduces the complexity of managing
-user preferences, making the code cleaner and more maintainable.
+The `Preferences `class provides methods for getting and setting values, handling `default`
+`values`, `data migration`, and `type conversion`. This abstraction reduces the complexity of
+managing
+user `preferences`, making the **code cleaner** and more **maintainable**.
 
 In summary, the ***Preferences*** class enhances the functionality of the Preferences Data Store,
 streamlining the management of user settings in Android apps.
@@ -24,18 +26,18 @@ the ```Preferences(context)``` constructor.
 ``Preferences.get(context)*** method creates a singleton reference, ensuring only one instance of
 the class throughout the app.
 
-> [!TIP]
-> The Use ```Preferences(context)``` with Hilt or another DI tool to maintain a single instance.
-
 ```kotlin
 val prefs = Preferences(context, "my_preferences.db")
 ```
+
+> [!TIP]
+> The Use ```Preferences(context)``` with Hilt or another DI tool to maintain a single instance.
 
 # Creating Keys
 
 Because Preferences DataStore does not use a predefined schema, you must use the corresponding key
 type function to define a key for each value that you need to store Preferences instance. For
-example, to define a key for an int value, use ```intPreferencesKey()```. Similarly others like 
+example, to define a key for an int value, use ```intPreferencesKey()```. Similarly others like
 stringPreferenceKey() etc. can be used to define other values.
 
 Like other keys the ```intPreferencesKey``` takes 3 args Preference ```name```, ```defaultValue```
